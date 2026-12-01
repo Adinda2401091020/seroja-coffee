@@ -110,9 +110,8 @@ document.querySelector('.hero').addEventListener('keydown', (event) => {
 });
 
 const revealElements = document.querySelectorAll(
-    '.section-heading, .role-card, .origin-card, .map-page-heading, .map-panel, ' +
-    '.impact-intro > div, .impact-table-wrap, .story-history-heading, .story-history-card, ' +
-    '.field-story-copy, .explore-card, .footer-main > *'
+    '.section-heading, .luwak-card, .origin-card, .map-page-heading, .map-panel, ' +
+    '.impact-card, .contact-copy, .contact-details > *, .explore-card, .footer-main > *'
 );
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -8,32 +8,29 @@ Current page assignments:
 
 Coffee Origin:
 - Pondok Gajah: Pondok_Gajah.jpg
-- Pondok Sayur: Hero-03.jpg (temporary)
 - Hakim: Hakim.jpg
 - Gele: Philosophy.jpg (temporary)
-- Bintang: Hero-02.jpg (temporary)
-- Atu Lintang: Principle.jpg (temporary)
-- Bur Lintang: values.jpg (temporary)
 
 Hero carousel:
 - Hero-01.jpg
 - Hero-02.jpg
 - Hero-03.jpg
 
-Our Roles:
-- Philosophy.jpg
-- values.jpg
-- Principle.jpg
+Gayo Wild Luwak story:
+- Journey: Hero-01.jpg
+- Post-harvest: Hero-02.jpg
 
-Coffee process:
-- Heritage Luwak Liar: Hero-01.jpg
-- Giling Basah: semiwash.jpeg
-- Basah: coffee-flores.jpeg
+Our Products:
+- Luwak Liar Gayo: luwak .jpeg
+- Semi Wash: semiwash.jpeg
+- Full Wash: coffee-flores.jpeg
 - Natural: Hero-02.jpg
 - Honey: honey .jpeg
+- Robusta: coffee-toraja.jpeg
 
 Replace photos marked temporary with documentation of the matching farm when
-available. Story and Explore origin cards also use temporary assignments.
+available. Product photos are current local assignments and may be replaced
+with dedicated packaging or product photography.
 
 Other available photos:
 - hero-01.jpeg

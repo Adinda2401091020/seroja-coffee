@@ -45,24 +45,21 @@ The page is a single scrollable landing page. Keep these sections in order:
 
 1. **Hero (`#home`)** — full-viewport image carousel, short story, CTA, previous
    and next controls, and slide indicators.
-2. **Our Roles (`#peran`)** — three equal cards for kebun, origin, and cangkir.
-3. **Coffee Origin (`#origin`)** — seven selected farm locations in Bener
-   Meriah: Pondok Gajah, Pondok Sayur, Hakim, Gele, Bintang, Atu Lintang, and
-   Bur Lintang. Mark temporary farm photos so they can be replaced.
-4. **Coffee Process (`#process`)** — cards for Heritage Luwak Liar, Giling
-   Basah, Basah, Natural, and Honey processes.
-5. **Origin map (`#dampak`)** — its own full-viewport section. The SVG is
-   traced from the supplied Aceh map artwork and is illustrative, not a
-   navigation map or precise geographic dataset.
-6. **Our Impact (`#our-impact`)** — impact statistics and table. Current values
-   are dummy examples and must not be presented as verified business data.
-7. **Story and history (`#riwayat`)** — three editorial cards for Our Story,
-   How it started, and Our Commitment.
-8. **Field story (`#cerita`)** — full-width photo and short editorial story.
-9. **Explore origins (`#jelajah`)** — four cards with location, variety, and
-   tasting notes.
-10. **Footer (`#kontak`)** — brand summary, navigation, and contact details.
-   Current location and email are examples.
+2. **Gayo Wild Luwak (`#peran`)** — a four-card grid for the journey, post-harvest
+   process, MPKG/Indonesian Geographical Indication/Halal, and traceability.
+3. **Coffee Origin (`#origin`)** — three selected farm locations in Bener
+   Meriah: Pondok Gajah, Hakim, and Gele. Mark temporary farm photos so they
+   can be replaced.
+4. **Our Products (`#jelajah`)** — six product cards: Luwak Liar Gayo, Semi
+   Wash, Full Wash, Natural, Honey, and Robusta.
+5. **Impact (`#dampak`)** — how Seroja connects buyers and farmers, builds
+   buyer confidence through clearer product origins, and brings Gayo coffee
+   across Indonesia. Do not invent impact metrics.
+6. **Origin map (`#peta`)** — its own full-viewport section. The SVG is traced
+   from the supplied Aceh map artwork and is illustrative, not a navigation
+   map or precise geographic dataset.
+7. **Contact (`#kontak`)** — Seroja Coffee Company contact details.
+8. **Footer (`#footer`)** — brand summary, navigation, and social links.
 
 Preserve the section IDs when possible because navigation links and CTAs use
 them.
@@ -70,9 +67,9 @@ them.
 ## Grid and card patterns
 
 - Use CSS Grid with `minmax(0, 1fr)` columns so long text cannot force overflow.
-- Desktop: three columns for Our Roles, Coffee Origin, and process cards; four for Explore.
-- Story and history uses three editorial cards on desktop.
-- Tablet: Explore changes to two columns.
+- Desktop: two columns for the Gayo Wild Luwak grid, three for Coffee Origin,
+  Our Products, and Impact.
+- Tablet: Our Products changes to two columns.
 - Mobile: cards stack in one column.
 - Role, product/process, story-history, and Explore cards share the same
   rounded surface, soft shadow, image height, copy padding, heading scale, and
