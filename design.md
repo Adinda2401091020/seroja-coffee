@@ -46,20 +46,23 @@ The page is a single scrollable landing page. Keep these sections in order:
 1. **Hero (`#home`)** — full-viewport image carousel, short story, CTA, previous
    and next controls, and slide indicators.
 2. **Gayo Wild Luwak (`#peran`)** — a four-card grid for the journey, post-harvest
-   process, MPKG/Indonesian Geographical Indication/Halal, and traceability.
-3. **Coffee Origin (`#origin`)** — three selected farm locations in Bener
+   process, certifications, and traceability.
+3. **Certifications (`certifications.html`)** — a dedicated page for MPKG,
+   Indonesian Geographical Indication, and Halal marks and certificate images.
+   Add official artwork when supplied; do not create or imply official logos.
+4. **Coffee Origin (`#origin`)** — three selected farm locations in Bener
    Meriah: Pondok Gajah, Hakim, and Gele. Mark temporary farm photos so they
    can be replaced.
-4. **Our Products (`#jelajah`)** — six product cards: Luwak Liar Gayo, Semi
-   Wash, Full Wash, Natural, Honey, and Robusta.
-5. **Impact (`#dampak`)** — how Seroja connects buyers and farmers, builds
+5. **Our Products (`#jelajah`)** — six product cards: Gayo Wild Luwak,
+   Semi-Washed, Fully Washed, Natural, Honey, and Robusta.
+6. **Impact (`#dampak`)** — how Seroja connects buyers and farmers, builds
    buyer confidence through clearer product origins, and brings Gayo coffee
    across Indonesia. Do not invent impact metrics.
-6. **Origin map (`#peta`)** — its own full-viewport section. The SVG is traced
+7. **Origin map (`#peta`)** — its own full-viewport section. The SVG is traced
    from the supplied Aceh map artwork and is illustrative, not a navigation
    map or precise geographic dataset.
-7. **Contact (`#kontak`)** — Seroja Coffee Company contact details.
-8. **Footer (`#footer`)** — brand summary, navigation, and social links.
+8. **Contact (`#kontak`)** — Seroja Coffee Company contact details.
+9. **Footer (`#footer`)** — brand summary, navigation, and social links.
 
 Preserve the section IDs when possible because navigation links and CTAs use
 them.
@@ -69,6 +72,7 @@ them.
 - Use CSS Grid with `minmax(0, 1fr)` columns so long text cannot force overflow.
 - Desktop: two columns for the Gayo Wild Luwak grid, three for Coffee Origin,
   Our Products, and Impact.
+- Desktop: three columns for the certification gallery; tablet changes to two.
 - Tablet: Our Products changes to two columns.
 - Mobile: cards stack in one column.
 - Role, product/process, story-history, and Explore cards share the same
@@ -127,8 +131,8 @@ small screens.
 
 ## Content and data
 
-- Keep Indonesian descriptions concise and human. English can be used for
-  section names or origin titles where it suits the brand.
+- Write all public-facing website copy in English. Keep descriptions concise
+  and human; preserve local place names and established product names.
 - Treat all current impact counts, partner descriptions, business location,
   contact details, and product/origin specifics as placeholders until verified
   information is supplied.
@@ -137,8 +141,12 @@ small screens.
 
 ## Files and maintenance
 
-- `index.html` — page structure, copy, image slots, card content, and detail
-  dialog.
+- `index.html` — landing page structure, copy, image slots, card content, and
+  detail dialog.
+- `certifications.html` — certification and recognition gallery; replace the
+  clearly marked logo and certificate slots with official artwork when supplied.
+- `certifications.js` — mobile navigation and current-year display for the
+  certifications page.
 - `styles.css` — tokens, layout, responsive rules, and animation.
 - `script.js` — mobile menu, carousel, local image loading, card details, and
   scroll reveal behavior.
