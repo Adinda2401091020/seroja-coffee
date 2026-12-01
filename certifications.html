@@ -1,27 +1,47 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#003A6C">
-    <meta name="description" content="Explore the certifications and recognitions connected with Seroja Coffee.">
-    <title>Certifications — Seroja Coffee</title>
+    <meta name="description" content="Discover the certifications, recognitions, and geographical origin behind Seroja Coffee Estate.">
+
+    <title>Our Certifications — Seroja Coffee Estate</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&amp;family=Roboto:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="certification.css">
+
+    <!-- JavaScript -->
     <script src="certifications.js" defer></script>
 </head>
+
 <body class="certification-page">
+
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-        <a class="brand" href="index.html#home" aria-label="Seroja Coffee, home">
-            <img class="brand-logo" src="assets/seroja-logo.png" alt="Seroja Coffee Estate">
+
+    <!-- HEADER -->
+    <header class="site-header" id="site-header">
+
+        <a class="brand" href="index.html#home" aria-label="Seroja Coffee Home">
+            <img src="assets/seroja-logo.png" alt="Seroja Coffee Estate" class="brand-logo">
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+
+        <button class="menu-toggle" type="button"
+                aria-expanded="false"
+                aria-controls="site-navigation">
             <span class="menu-toggle-label">Menu</span>
-            <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+            <span class="menu-icon">
+                <i></i>
+                <i></i>
+            </span>
         </button>
+
         <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
             <a href="index.html#peran">Gayo Luwak</a>
             <a href="certifications.html" aria-current="page">Certifications</a>
@@ -30,107 +50,491 @@
             <a href="index.html#dampak">Impact</a>
             <a href="index.html#peta">Our Map</a>
         </nav>
-        <a class="header-link" href="index.html#kontak">Get in touch <span aria-hidden="true">↗</span></a>
+
+        <a href="index.html#kontak" class="header-link">
+            Get in touch <span>↗</span>
+        </a>
+
     </header>
 
+
     <main id="main-content">
-        <section class="certification-intro">
-            <div class="certification-intro-heading">
-                <p class="eyebrow"><span></span> Seroja Coffee · Quality &amp; Recognition</p>
-                <h1>Certifications<br><em>and credentials.</em></h1>
+
+        <!-- HERO SECTION -->
+        <section class="cert-hero">
+
+            <div class="hero-background">
+                <div class="hero-circle hero-circle-one"></div>
+                <div class="hero-circle hero-circle-two"></div>
+                <div class="hero-grain"></div>
             </div>
-            <div class="certification-intro-aside">
-                <p>A considered record of the recognitions, origin, and standards connected with Seroja Coffee.</p>
-                <a class="certification-back-link" href="index.html#peran">← Back to Gayo Wild Luwak</a>
+
+            <div class="cert-hero-content">
+
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    SEROJA COFFEE ESTATE
+                    <span class="eyebrow-dot"></span>
+                    QUALITY & RECOGNITION
+                </div>
+
+                <h1>
+                    Our standards,<br>
+                    <em>our recognition.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Behind every cup is a story of origin, dedication,
+                    and commitment to quality. Explore the recognitions
+                    and standards connected with Seroja Coffee.
+                </p>
+
+                <a href="#recognitions" class="hero-button">
+                    Explore our credentials
+                    <span>↓</span>
+                </a>
+
             </div>
+
+            <div class="hero-side-note">
+                <span>01 / 03</span>
+                <span class="side-note-line"></span>
+                <span>GAYO HIGHLANDS · ACEH</span>
+            </div>
+
+            <div class="hero-bottom">
+                <span>EST. IN THE HIGHLANDS OF GAYO</span>
+                <span>QUALITY IS OUR COMMITMENT</span>
+            </div>
+
         </section>
 
-        <section class="certification-gallery" aria-label="Seroja Coffee certifications and recognitions">
+
+        <!-- INTRODUCTION -->
+        <section class="cert-introduction section-padding">
+
+            <div class="section-label">
+                <span>01</span>
+                <span class="label-line"></span>
+                OUR COMMITMENT
+            </div>
+
+            <div class="intro-grid">
+
+                <div class="intro-heading">
+                    <h2>
+                        More than<br>
+                        <em>a mark.</em>
+                    </h2>
+                </div>
+
+                <div class="intro-description">
+                    <p class="intro-lead">
+                        Every recognition represents a commitment
+                        to the origin, identity, and quality of our coffee.
+                    </p>
+
+                    <p>
+                        From the highlands of Gayo, Seroja Coffee
+                        embraces the values of responsible sourcing,
+                        authentic origin, and standards that matter.
+                        These credentials reflect the identity and
+                        dedication behind our coffee journey.
+                    </p>
+
+                    <div class="intro-signature">
+                        <span class="signature-line"></span>
+                        <span>Seroja Coffee Estate</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECOGNITION OVERVIEW -->
+        <section class="recognition-section section-padding" id="recognitions">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="section-label">
+                        <span>02</span>
+                        <span class="label-line"></span>
+                        RECOGNITION & STANDARDS
+                    </div>
+
+                    <h2>
+                        Our credentials,<br>
+                        <em>our story.</em>
+                    </h2>
+                </div>
+
+                <p class="section-heading-description">
+                    A closer look at the recognitions and standards
+                    associated with the Seroja Coffee identity.
+                </p>
+
+            </div>
+
+
+            <!-- CREDENTIAL 01 -->
             <article class="credential-card">
-                <div class="credential-heading">
+
+                <div class="credential-top">
                     <span class="credential-number">01</span>
-                    <div>
-                        <span class="card-kicker">RECOGNITION</span>
-                        <h2>MPKG</h2>
-                        <p>Recognition associated with Seroja's Gayo wild luwak coffee.</p>
+                    <span class="credential-category">RECOGNITION</span>
+                </div>
+
+                <div class="credential-content">
+
+                    <div class="credential-info">
+
+                        <div class="credential-mark mark-mpkg">
+                            <span class="mark-small">ASSOCIATED RECOGNITION</span>
+                            <strong>MPKG</strong>
+                            <span class="mark-bottom">GAYO COFFEE</span>
+                        </div>
+
+                        <div class="credential-text">
+                            <span class="credential-index">01 / RECOGNITION</span>
+                            <h3>MPKG</h3>
+
+                            <p>
+                                Recognition associated with Seroja's
+                                Gayo wild luwak coffee and its identity
+                                within the coffee community.
+                            </p>
+
+                            <span class="credential-status">
+                                <span class="status-dot"></span>
+                                Recognition information
+                            </span>
+                        </div>
+
                     </div>
-                </div>
-                <div class="credential-logo-slot" aria-label="Space for the official MPKG logo">
-                    <span class="credential-slot-label">OFFICIAL MARK</span>
-                    <span class="credential-logo-frame">Logo artwork</span>
-                </div>
-                <div class="credential-document-slot" aria-label="Space for the official MPKG certificate">
-                    <span class="credential-slot-label">CERTIFICATE</span>
-                    <div class="certificate-preview" aria-hidden="true">
-                        <span class="certificate-seal"></span>
-                        <span class="certificate-rule"></span>
-                        <span class="certificate-rule certificate-rule-short"></span>
-                        <span class="certificate-signature"></span>
+
+                    <div class="document-area">
+
+                        <div class="document-heading">
+                            <span>DOCUMENTATION</span>
+                            <span>01</span>
+                        </div>
+
+                        <button class="document-preview"
+                                type="button"
+                                data-title="MPKG Recognition"
+                                data-description="Official recognition document">
+
+                            <div class="paper-document">
+                                <div class="paper-top">
+                                    <span>OFFICIAL DOCUMENT</span>
+                                    <span class="paper-seal">S</span>
+                                </div>
+
+                                <div class="paper-body">
+                                    <span class="paper-caption">RECOGNITION</span>
+                                    <strong>MPKG</strong>
+                                    <span class="paper-divider"></span>
+                                    <span class="paper-line"></span>
+                                    <span class="paper-line short"></span>
+                                    <span class="paper-stamp">SER OJA</span>
+                                    <span class="paper-signature"></span>
+                                </div>
+
+                                <span class="paper-footer">SEROJA COFFEE ESTATE</span>
+                            </div>
+
+                            <span class="preview-overlay">
+                                <span class="preview-icon">↗</span>
+                                View document
+                            </span>
+
+                        </button>
+
+                        <p class="document-caption">
+                            Official document artwork
+                        </p>
+
                     </div>
-                    <p>Official document artwork</p>
+
                 </div>
+
             </article>
 
+
+            <!-- CREDENTIAL 02 -->
             <article class="credential-card">
-                <div class="credential-heading">
+
+                <div class="credential-top">
                     <span class="credential-number">02</span>
-                    <div>
-                        <span class="card-kicker">GEOGRAPHICAL ORIGIN</span>
-                        <h2>Indonesian Geographical Indication</h2>
-                        <p>Geographical identity connected with the coffee's place of origin.</p>
+                    <span class="credential-category">GEOGRAPHICAL ORIGIN</span>
+                </div>
+
+                <div class="credential-content">
+
+                    <div class="credential-info">
+
+                        <div class="credential-mark mark-gi">
+                            <span class="gi-symbol">GI</span>
+                            <strong>INDONESIA</strong>
+                            <span class="mark-bottom">GEOGRAPHICAL INDICATION</span>
+                        </div>
+
+                        <div class="credential-text">
+                            <span class="credential-index">02 / ORIGIN</span>
+                            <h3>Geographical<br>Indication</h3>
+
+                            <p>
+                                Geographical identity that connects
+                                a product with its specific place of
+                                origin, local characteristics, and heritage.
+                            </p>
+
+                            <span class="credential-status">
+                                <span class="status-dot"></span>
+                                Origin information
+                            </span>
+                        </div>
+
                     </div>
-                </div>
-                <div class="credential-logo-slot" aria-label="Space for the official Geographical Indication logo">
-                    <span class="credential-slot-label">OFFICIAL MARK</span>
-                    <span class="credential-logo-frame">Logo artwork</span>
-                </div>
-                <div class="credential-document-slot" aria-label="Space for the official Geographical Indication certificate">
-                    <span class="credential-slot-label">CERTIFICATE</span>
-                    <div class="certificate-preview" aria-hidden="true">
-                        <span class="certificate-seal"></span>
-                        <span class="certificate-rule"></span>
-                        <span class="certificate-rule certificate-rule-short"></span>
-                        <span class="certificate-signature"></span>
+
+                    <div class="document-area">
+
+                        <div class="document-heading">
+                            <span>DOCUMENTATION</span>
+                            <span>02</span>
+                        </div>
+
+                        <button class="document-preview"
+                                type="button"
+                                data-title="Geographical Indication"
+                                data-description="Geographical origin document">
+
+                            <div class="paper-document">
+                                <div class="paper-top">
+                                    <span>INDONESIA</span>
+                                    <span class="paper-seal">GI</span>
+                                </div>
+
+                                <div class="paper-body">
+                                    <span class="paper-caption">GEOGRAPHICAL ORIGIN</span>
+                                    <strong>GAYO</strong>
+                                    <span class="paper-divider"></span>
+                                    <span class="paper-line"></span>
+                                    <span class="paper-line short"></span>
+                                    <span class="paper-stamp">INDONESIA</span>
+                                    <span class="paper-signature"></span>
+                                </div>
+
+                                <span class="paper-footer">GEOGRAPHICAL IDENTITY</span>
+                            </div>
+
+                            <span class="preview-overlay">
+                                <span class="preview-icon">↗</span>
+                                View document
+                            </span>
+
+                        </button>
+
+                        <p class="document-caption">
+                            Official document artwork
+                        </p>
+
                     </div>
-                    <p>Official document artwork</p>
+
                 </div>
+
             </article>
 
+
+            <!-- CREDENTIAL 03 -->
             <article class="credential-card">
-                <div class="credential-heading">
+
+                <div class="credential-top">
                     <span class="credential-number">03</span>
-                    <div>
-                        <span class="card-kicker">CERTIFICATION</span>
-                        <h2>Halal</h2>
-                        <p>Halal certification information for Seroja Coffee products.</p>
+                    <span class="credential-category">PRODUCT ASSURANCE</span>
+                </div>
+
+                <div class="credential-content">
+
+                    <div class="credential-info">
+
+                        <div class="credential-mark mark-halal">
+                            <span class="halal-symbol">حلال</span>
+                            <strong>HALAL</strong>
+                            <span class="mark-bottom">PRODUCT ASSURANCE</span>
+                        </div>
+
+                        <div class="credential-text">
+                            <span class="credential-index">03 / CERTIFICATION</span>
+                            <h3>Halal</h3>
+
+                            <p>
+                                Halal certification information
+                                demonstrating the product's compliance
+                                with applicable halal requirements.
+                            </p>
+
+                            <span class="credential-status">
+                                <span class="status-dot"></span>
+                                Certification information
+                            </span>
+                        </div>
+
                     </div>
-                </div>
-                <div class="credential-logo-slot" aria-label="Space for the official Halal logo">
-                    <span class="credential-slot-label">OFFICIAL MARK</span>
-                    <span class="credential-logo-frame">Logo artwork</span>
-                </div>
-                <div class="credential-document-slot" aria-label="Space for the official Halal certificate">
-                    <span class="credential-slot-label">CERTIFICATE</span>
-                    <div class="certificate-preview" aria-hidden="true">
-                        <span class="certificate-seal"></span>
-                        <span class="certificate-rule"></span>
-                        <span class="certificate-rule certificate-rule-short"></span>
-                        <span class="certificate-signature"></span>
+
+                    <div class="document-area">
+
+                        <div class="document-heading">
+                            <span>DOCUMENTATION</span>
+                            <span>03</span>
+                        </div>
+
+                        <button class="document-preview"
+                                type="button"
+                                data-title="Halal Certification"
+                                data-description="Halal certification document">
+
+                            <div class="paper-document">
+                                <div class="paper-top">
+                                    <span>PRODUCT ASSURANCE</span>
+                                    <span class="paper-seal">H</span>
+                                </div>
+
+                                <div class="paper-body">
+                                    <span class="paper-caption">CERTIFICATION</span>
+                                    <strong>HALAL</strong>
+                                    <span class="paper-divider"></span>
+                                    <span class="paper-line"></span>
+                                    <span class="paper-line short"></span>
+                                    <span class="paper-stamp">HALAL</span>
+                                    <span class="paper-signature"></span>
+                                </div>
+
+                                <span class="paper-footer">SEROJA COFFEE ESTATE</span>
+                            </div>
+
+                            <span class="preview-overlay">
+                                <span class="preview-icon">↗</span>
+                                View document
+                            </span>
+
+                        </button>
+
+                        <p class="document-caption">
+                            Official document artwork
+                        </p>
+
                     </div>
-                    <p>Official document artwork</p>
+
                 </div>
+
             </article>
+
+            <p class="credential-disclaimer">
+                The visual document previews above are placeholders
+                for design purposes and are not official certificates.
+                Replace them with verified documents before publication.
+            </p>
+
         </section>
+
+
+        <!-- CLOSING SECTION -->
+        <section class="cert-closing">
+
+            <div class="closing-decoration"></div>
+
+            <div class="closing-content">
+
+                <span class="closing-eyebrow">
+                    SEROJA COFFEE ESTATE · GAYO, ACEH
+                </span>
+
+                <h2>
+                    Rooted in origin.<br>
+                    <em>Driven by quality.</em>
+                </h2>
+
+                <p>
+                    Every recognition tells a story of origin,
+                    dedication, and the people behind every cup.
+                </p>
+
+                <a href="index.html#origin" class="closing-link">
+                    Discover our origin <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="closing-bottom">
+                <span>FROM THE HIGHLANDS OF GAYO</span>
+                <span>WITH CARE, FROM FARM TO CUP</span>
+            </div>
+
+        </section>
+
     </main>
 
-    <footer class="site-footer">
-        <div class="footer-main">
-            <div class="footer-about">
-                <a class="brand footer-brand" href="index.html#home" aria-label="Seroja Coffee, back to top">
-                    <img class="brand-logo" src="assets/seroja-logo.png" alt="Seroja Coffee Estate">
-                </a>
-                <p>Thoughtfully selected coffee from the farm, crafted with care.</p>
+
+    <!-- DOCUMENT MODAL -->
+    <div class="document-modal" id="document-modal"
+         role="dialog" aria-modal="true"
+         aria-labelledby="modal-title"
+         aria-hidden="true">
+
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <div class="modal-container">
+
+            <button class="modal-close" type="button"
+                    aria-label="Close document preview"
+                    data-close-modal>
+                ×
+            </button>
+
+            <div class="modal-header">
+                <span>DOCUMENT PREVIEW</span>
+                <h2 id="modal-title">Document title</h2>
+                <p id="modal-description"></p>
             </div>
+
+            <div class="modal-document" id="modal-document">
+                <!-- Preview is inserted by JavaScript -->
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-about">
+
+                <a class="brand footer-brand" href="index.html#home">
+                    <img src="assets/seroja-logo.png"
+                         alt="Seroja Coffee Estate"
+                         class="brand-logo">
+                </a>
+
+                <p>
+                    Thoughtfully selected coffee from the farm,
+                    crafted with care.
+                </p>
+
+                <span class="footer-origin">
+                    ROOTED IN THE HIGHLANDS OF GAYO
+                </span>
+
+            </div>
+
+
             <div class="footer-links">
                 <h2>Explore</h2>
                 <a href="index.html#peran">Gayo Luwak</a>
@@ -140,22 +544,52 @@
                 <a href="index.html#dampak">Impact</a>
                 <a href="index.html#peta">Our Map</a>
             </div>
+
+
             <div class="footer-links">
                 <h2>Follow us</h2>
-                <a href="https://www.instagram.com/serojacoffeeestate/">Instagram</a>
-                <a href="https://wa.me/6285121086993" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-                <a href="https://www.tiktok.com/@serojacoffeeestate" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://www.instagram.com/serojacoffeeestate/"
+                   target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+
+                <a href="https://wa.me/6285121086993"
+                   target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+
+                <a href="https://www.tiktok.com/@serojacoffeeestate"
+                   target="_blank" rel="noopener noreferrer">TikTok ↗</a>
             </div>
+
+
             <div class="footer-contact">
                 <h2>Find us</h2>
-                <span>Aceh, Indonesia <small>Makmur Sentosa Village, Bandar District, Bener Meriah Regency, Aceh, Indonesia</small></span>
-                <a href="index.html#kontak">Contact details <span aria-hidden="true">↗</span></a>
+
+                <span>
+                    Aceh, Indonesia
+
+                    <small>
+                        Makmur Sentosa Village, Bandar District,
+                        Bener Meriah Regency, Aceh, Indonesia.
+                    </small>
+                </span>
+
+                <a href="index.html#kontak">
+                    Contact details ↗
+                </a>
             </div>
-            <a class="back-top" href="#main-content">Back to top ↑</a>
+
+
+            <a href="#main-content" class="back-top">
+                Back to top ↑
+            </a>
+
         </div>
+
+
         <div class="footer-bottom">
-            <span>© <span id="current-year"></span> Seroja Coffee</span>
+            <span>© <span id="current-year"></span> Seroja Coffee Estate</span>
+            <span>CRAFTED WITH CARE IN GAYO, ACEH</span>
         </div>
+
     </footer>
+
 </body>
 </html>

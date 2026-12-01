@@ -4,31 +4,33 @@ const slides = Array.from(document.querySelectorAll('.hero-slide'));
 const slideDots = Array.from(document.querySelectorAll('.slide-dot'));
 const slideCurrent = document.querySelector('#slide-current');
 let activeSlide = 0;
-menuToggle.addEventListener('click', () => {
-    const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-    menuToggle.setAttribute('aria-expanded', String(!isOpen));
-    navigation.classList.toggle('is-open', !isOpen);
-});
+if (menuToggle && navigation) {
+    menuToggle.addEventListener('click', () => {
+        const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isOpen));
+        navigation.classList.toggle('is-open', !isOpen);
+    });
+
+    navigation.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            navigation.classList.remove('is-open');
+        }
+    });
+}
 
 document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
 
-    if (detailDialog.open) {
+    if (detailDialog?.open) {
         detailDialog.close();
         return;
     }
 
-    if (menuToggle.getAttribute('aria-expanded') === 'true') {
+    if (menuToggle && navigation && menuToggle.getAttribute('aria-expanded') === 'true') {
         menuToggle.setAttribute('aria-expanded', 'false');
         navigation.classList.remove('is-open');
         menuToggle.focus();
-    }
-});
-
-navigation.addEventListener('click', (event) => {
-    if (event.target.closest('a')) {
-        menuToggle.setAttribute('aria-expanded', 'false');
-        navigation.classList.remove('is-open');
     }
 });
 
@@ -62,11 +64,11 @@ slideDots.forEach((dot) => {
 });
 
 const detailDialog = document.querySelector('.detail-dialog');
-const dialogImage = detailDialog.querySelector('.dialog-image');
-const dialogTitle = detailDialog.querySelector('#detail-title');
-const dialogKicker = detailDialog.querySelector('.dialog-kicker');
-const dialogDescription = detailDialog.querySelector('.dialog-description');
-const dialogExtra = detailDialog.querySelector('.dialog-extra');
+const dialogImage = detailDialog?.querySelector('.dialog-image');
+const dialogTitle = detailDialog?.querySelector('#detail-title');
+const dialogKicker = detailDialog?.querySelector('.dialog-kicker');
+const dialogDescription = detailDialog?.querySelector('.dialog-description');
+const dialogExtra = detailDialog?.querySelector('.dialog-extra');
 
 document.querySelectorAll('[data-open-detail]').forEach((button) => {
     button.addEventListener('click', () => {
@@ -87,24 +89,24 @@ document.querySelectorAll('[data-open-detail]').forEach((button) => {
         dialogDescription.textContent = description.textContent;
         dialogExtra.textContent = extra || '';
         dialogExtra.hidden = !extra;
-        detailDialog.showModal();
+        if (typeof detailDialog.showModal === 'function') detailDialog.showModal();
     });
 });
 
-detailDialog.querySelector('.dialog-close').addEventListener('click', () => {
+detailDialog?.querySelector('.dialog-close')?.addEventListener('click', () => {
     detailDialog.close();
 });
 
-detailDialog.addEventListener('cancel', (event) => {
+detailDialog?.addEventListener('cancel', (event) => {
     event.preventDefault();
     detailDialog.close();
 });
 
-detailDialog.addEventListener('click', (event) => {
+detailDialog?.addEventListener('click', (event) => {
     if (event.target === detailDialog) detailDialog.close();
 });
 
-document.querySelector('.hero').addEventListener('keydown', (event) => {
+document.querySelector('.hero')?.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowLeft') showSlide(activeSlide - 1);
     if (event.key === 'ArrowRight') showSlide(activeSlide + 1);
 });
@@ -149,4 +151,5 @@ if ('IntersectionObserver' in window && !prefersReducedMotion) {
     revealVisibleElements();
 }
 
-document.querySelector('#current-year').textContent = new Date().getFullYear();
+const currentYear = document.querySelector('#current-year');
+if (currentYear) currentYear.textContent = new Date().getFullYear();
