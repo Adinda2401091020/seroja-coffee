@@ -705,16 +705,18 @@ td:nth-child(3) { color: var(--primary); font-weight: 600; }
 
 .impact-card {
     position: relative;
-    min-height: 270px;
-    padding: 30px 28px;
+    overflow: hidden;
     border: 1px solid rgb(0 58 108 / 11%);
     border-radius: 16px;
     background: rgb(255 255 255 / 82%);
 }
 
+.impact-card > img { display: block; width: 100%; height: 190px; object-fit: cover; }
+.impact-card-copy { min-height: 270px; padding: 25px 28px 30px; }
+
 .impact-number {
     display: block;
-    margin-bottom: 36px;
+    margin-bottom: 24px;
     color: var(--blue-bright);
     font-family: var(--display);
     font-size: 36px;
@@ -778,7 +780,7 @@ td:nth-child(3) { color: var(--primary); font-weight: 600; }
     .luwak-card-copy { padding: 24px; }
     .explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .impact-grid { gap: 14px; }
-    .impact-card { padding: 25px 22px; }
+    .impact-card-copy { padding: 23px 22px 26px; }
     .contact-section { gap: 40px; }
 }
 
@@ -796,8 +798,8 @@ td:nth-child(3) { color: var(--primary); font-weight: 600; }
     .origin-card .card-copy > p, .explore-copy > p { min-height: 0; }
     .explore-grid { grid-template-columns: 1fr; gap: 16px; }
     .explore-copy { min-height: 0; padding: 21px; }
-    .impact-card { min-height: 0; padding: 25px 23px 27px; }
-    .impact-number { margin-bottom: 25px; }
+    .impact-card > img { height: clamp(190px, 58vw, 260px); }
+    .impact-card-copy { min-height: 0; padding: 21px 23px 27px; }
     .contact-section { grid-template-columns: minmax(0, 1fr); gap: 38px; }
     .contact-copy h2 { font-size: clamp(43px, 12vw, 58px); }
     .contact-details > a, .contact-details > div { grid-template-columns: 74px minmax(0, 1fr) 16px; gap: 10px; padding: 17px 0; }
